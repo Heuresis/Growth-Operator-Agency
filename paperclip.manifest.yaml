@@ -21,7 +21,7 @@ workspace:
     41 agents, 36 skills, 11-compartment creator context profile.
     The agent is thin. The workspace is smart. The workspace IS the product.
   publisher: heuresis
-  license: MIT
+  license: Heuresis-Source-1.0
   homepage: https://github.com/Heuresis/Growth-Operator-Agency
   domain: info-products · coaching · consulting · creator-businesses
 

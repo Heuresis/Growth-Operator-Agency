@@ -15,7 +15,7 @@ growth-operating-agency/
 ├── ENCODING.md          → the 11-part schema that captures your business in one file
 ├── company.yaml         → YOUR business (ICP · offer · voice · budgets · integrations)
 │                          Fill this once. All 36 skills read from it.
-└── LICENSE              → MIT. Free forever.
+└── LICENSE              → Heuresis Source License 1.0.
 ```
 
 **Why these 5 matter:** `SYSTEM.md` makes a generic AI (Claude, ChatGPT, Cursor) become *your* growth operator on first read. `INVARIANTS.md` keeps it from drifting into generic AI slop. `company.yaml` is the one file you touch — it encodes your business so every skill output sounds like YOU.

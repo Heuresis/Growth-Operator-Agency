@@ -82,6 +82,6 @@
   <line class="hair" x1="80" y1="960" x2="820" y2="960"/>
 
   <!-- Footer -->
-  <text class="mono foot graphite" x="80" y="985">Growth Operating Agency · v1.1 · MIT</text>
+  <text class="mono foot graphite" x="80" y="985">Growth Operating Agency · v1.1 · Source-Available</text>
   <text class="mono foot graphite" x="820" y="985" text-anchor="end">heuresis.ai</text>
 </svg>
