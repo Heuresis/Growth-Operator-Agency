@@ -6,8 +6,7 @@
   <img alt="Heuresis" src="docs/assets/heuresis-logo-light.png" width="220">
 </picture>
 
-<br/>
-<br/>
+<br/><br/>
 
 <h1>Growth Operator Agency</h1>
 
@@ -23,87 +22,27 @@
 
 <br/>
 
-<img alt="Growth Operator Agency workspace running live on Canopy — agents drafting a VSL, signals routing in real time" src="docs/assets/canopy-growth-operator-agency.webp" width="100%">
+<img alt="Growth Operator Agency running live on Canopy" src="docs/assets/canopy-growth-operator-agency.webp" width="100%">
 
 <p align="center"><em>Live on <a href="https://github.com/Miosa-osa/canopy">Canopy</a>.</em></p>
-
-<br/>
 
 ---
 
 ## What is this?
 
-Think of it like this: your business has departments — research, marketing, sales, launch, scale. Each department has a head and a team. Each team follows your playbooks, your scripts, your standards.
+Your business has departments — research, marketing, sales, launch, scale — each with its own playbooks and standards. **Growth Operator Agency is that whole org chart, written down as a folder of plain files** any AI can read and run.
 
-**Growth Operator Agency is that whole org chart, written down as a folder of plain markdown files.**
+## How do I use it?
 
-Open the folder. Hand it to any AI agent — Claude, ChatGPT, Cursor, OpenClaw. The agent reads `SYSTEM.md`, learns who it is, learns your business, and starts working a department.
+Hand this repo to your AI agent — Claude, ChatGPT, Cursor, whatever you use — and tell it to set itself up. Then just talk to it. It learns your business and guides you from there: ask it to write your VSL, plan a launch, or draft a month of content.
 
-You stay in the loop on the calls that need your judgement. The rest runs while you sleep.
-
-| Step | What happens |
-|---|---|
-| **01** | Clone the folder |
-| **02** | Fill in `company.yaml` with your business — offer, ICP, voice, pricing |
-| **03** | Hand the folder to any agent. It reads `SYSTEM.md`, becomes a growth operator, and starts shipping |
-
-<br/>
-
----
-
-## Without this · With this
-
-| Without | With |
-|---|---|
-| You write every VSL, every email, every ad — because no one else can match your voice. | The voice is encoded. Agents draft in your patterns. You approve. |
-| The closer leaves at month 8. The pipeline collapses. | Sales judgement is in `agents/sales/`. The next closer onboards in a day. |
-| The VA copies last quarter's launch and the offer falls flat. | `plan-launch` reads your offer, your audience, your win patterns — and ships a launch built on the work that actually converted. |
-| Quality decays the moment you stop reviewing every asset. | Every output passes the blind output test before it ships. Below 0.8 S/N, it's rejected automatically. |
-| Your business stops when you stop. | Your business runs while you sleep, with receipts. |
-
-<br/>
-
----
-
-## Try it
-
-```bash
-git clone https://github.com/Heuresis/Growth-Operator-Agency.git your-workspace
-cd your-workspace
-./boot.sh
-```
-
-Boot prints the workspace credentials and runtime install options. Then
-install into your runtime of choice:
-
-```bash
-./scripts/install.sh --tool claude-code
-```
-
-Eleven runtimes supported. See [Multi-tool integrations](#multi-tool-integrations).
-
-Fill in `company.yaml` with your business context. Then ask for what you need:
-
-```
-/research          a market research brief
-/build-icp         a customer profile
-/design-offer      an offer document
-/build-vsl         a video sales letter
-/build-funnel      a 7-layer funnel
-/ad-creative       hundreds of ad variants
-/plan-launch       a launch plan
-/build-sop         a team SOP
-```
-
-Full setup walkthrough: **[Quickstart](docs/QUICKSTART.md)** · 30 minutes.
-
-<br/>
+No setup ceremony. You talk, it works.
 
 ---
 
 ## How it fits together
 
-Every Heuresis workspace is the same shape. A boot layer reads your business context, then activates the org-chart, skill outputs, methodology brain, and trigger manifest. Eleven runtime integrations ship — see [Multi-tool integrations](#multi-tool-integrations).
+Every Heuresis workspace is the same shape — a boot layer reads your business context, then runs the org chart, the skills, the reference brain, and the trigger manifest.
 
 ```text
 ┌──────────────────────────────────────────────────────────────┐
@@ -216,7 +155,7 @@ Each file is plain text. Each folder is owned by you. Nothing is locked behind a
 - **Follow-up sequence** — triggered 48 hours after every call
 - **Upsell page** — shipped once the funnel proves out
 
-Every action leaves a receipt. Every variant tracks its own conversion. Every winner gets promoted. Every paused variant tells you why.
+Every action leaves a receipt. Every winner gets promoted. Every paused variant tells you why.
 
 <br/>
 
@@ -224,15 +163,7 @@ Every action leaves a receipt. Every variant tracks its own conversion. Every wi
 
 ## Runs while you sleep
 
-Wire the workspace into a runtime with **cron, webhook, and event triggers**. The agents keep working without you in the room.
-
-- **Monday 09:00 (cron)** — retention-agent runs a health check on every active client
-- **On `lead.captured` (webhook)** — ICP-match scoring fires, nurture sequence routed
-- **On `launch.cart.closed` (event)** — launch-report generated within 48 hours
-- **Daily 06:00 (cron)** — content-agent queues 4 LinkedIn posts, 2 short-form hooks
-- **Continuous (event)** — retargeting-agent swaps creatives based on CTR
-
-Triggers are declared in [`paperclip.manifest.yaml`](paperclip.manifest.yaml). Wire them to your scheduler and the workspace operates as a 24/7 growth team.
+Wire the workspace to a scheduler and the agents keep working without you in the room — drafting content each morning, scoring new leads as they land, generating a launch report the moment a cart closes. Triggers live in [`paperclip.manifest.yaml`](paperclip.manifest.yaml).
 
 <br/>
 
@@ -240,17 +171,15 @@ Triggers are declared in [`paperclip.manifest.yaml`](paperclip.manifest.yaml). W
 
 ## What you get
 
-**7 agent-first departments. 41 agents. 36 skills.**
+Seven departments, ready to run:
 
-- **Foundations** — research · ICP · niche · offer · brand voice
-- **Marketing** — content · YouTube · short-form · X · LinkedIn · stories · paid ads · SEO · podcast
-- **Nurture** — email sequences · lead magnets · community · webinars · SMS
-- **Sales** — VSL · funnel · sales scripts · DM sales · call prep · proposal · CRM
-- **Launch** — launch manager · post-launch analyst
-- **Scale** — SOPs · team hiring · competitor intel · financial · retention · case studies
+- **Foundations** — research · ICP · positioning · offer · brand voice
+- **Marketing** — content · YouTube · short-form · X · LinkedIn · paid ads
+- **Nurture** — email · lead magnets · webinars
+- **Sales** — VSL · funnel · sales scripts · proposals · objection handling
+- **Launch** — launch plans · post-launch reports
+- **Scale** — SOPs · hiring · competitor intel · case studies
 - **Partnerships** — JV webinars · affiliate · referral
-
-Each department is a full department rebuilt as agent-first — agents that carry your judgement, read signals, and make decisions.
 
 <br/>
 
@@ -258,109 +187,23 @@ Each department is a full department rebuilt as agent-first — agents that carr
 
 ## Multi-tool integrations
 
-The workspace is files. Files run anywhere that reads files. The Agency
-ships conversion + install scripts so the same agents work across every
-major agentic coding tool — no vendor lock, no rewrite.
+It's just files, so it runs in any major AI tool — no lock-in, no rewrite.
 
-| Tool | Install | Destination |
-|---|---|---|
-| **Claude Code** | `./scripts/install.sh --tool claude-code` | `~/.claude/agents/heuresis-growth-operator-agency/` |
-| **GitHub Copilot** | `./scripts/install.sh --tool copilot` | `~/.github/agents/` + `~/.copilot/agents/` |
-| **Antigravity (Gemini)** | `./scripts/install.sh --tool antigravity` | `~/.gemini/antigravity/skills/` |
-| **Gemini CLI** | `./scripts/install.sh --tool gemini-cli` | `~/.gemini/extensions/heuresis-growth-operator-agency/` |
-| **OpenCode** | `./scripts/install.sh --tool opencode` | `./.opencode/agents/` |
-| **Cursor** | `./scripts/install.sh --tool cursor` | `./.cursor/rules/` |
-| **Aider** | `./scripts/install.sh --tool aider` | `./CONVENTIONS.md` |
-| **Windsurf** | `./scripts/install.sh --tool windsurf` | `./.windsurfrules` |
-| **OpenClaw** | `./scripts/install.sh --tool openclaw` | `~/.openclaw/heuresis-growth-operator-agency/` |
-| **Qwen Code** | `./scripts/install.sh --tool qwen` | `./.qwen/agents/` |
-| **Kimi Code** | `./scripts/install.sh --tool kimi` | `~/.config/kimi/agents/` |
-
-Five tools (Antigravity, Gemini CLI, OpenClaw, Cursor, Kimi) require format
-conversion — the install script handles it transparently. To inspect the
-converted artifacts before deploying:
-
-```bash
-./scripts/convert.sh --tool <tool-name>
-ls build/<tool-name>/
-```
-
-Every tool has its own README with activation patterns, customization notes,
-and uninstall steps. Full list: **[integrations/README.md](integrations/README.md)**.
-
-Runtime-swappable. Your workspace is the asset. The runtime is replaceable.
-
-<br/>
-
----
-
-## Capabilities
-
-What every Heuresis workspace ships with, regardless of which runtime you point at it.
-
-| Property | What it does |
+| Tool | Install |
 |---|---|
-| **Plain-text workspace** | Every agent, skill, and framework is markdown + YAML. Read it, fork it, version it, diff it. |
-| **Runtime-portable** | The same files run across every major agentic tool. Eleven integrations ship — see [Multi-tool integrations](#multi-tool-integrations). |
-| **Goal ancestry** | Every skill carries the company's mission, ICP, offer, and brand voice as live context. Agents act on the *why*, not just the *what*. |
-| **Encoded judgement** | Agents carry the operator's decisions, priors, and quality standards. The workspace replicates the operator's judgement, not their task list. |
-| **Receipt trail** | Every cycle leaves an artefact — a brief, a draft, a score, a diagnostic. Auditable end-to-end. |
-| **Compounding library** | Wins, swipe-file additions, and benchmark updates feed back into the workspace. Every cycle sharpens the next. |
-| **Trigger-ready** | Cron, webhook, and event triggers declared in a manifest. Wire to any scheduler — daily kicks, post-publish audits, lead-routing — and the workspace operates while you sleep. |
-| **Yours to run** | Source-available. Solo operators run it free, forever. Companies and client work: [Syed@heuresis.ai](mailto:Syed@heuresis.ai). |
+| **Claude Code** | `./scripts/install.sh --tool claude-code` |
+| **GitHub Copilot** | `./scripts/install.sh --tool copilot` |
+| **Antigravity (Gemini)** | `./scripts/install.sh --tool antigravity` |
+| **Gemini CLI** | `./scripts/install.sh --tool gemini-cli` |
+| **OpenCode** | `./scripts/install.sh --tool opencode` |
+| **Cursor** | `./scripts/install.sh --tool cursor` |
+| **Aider** | `./scripts/install.sh --tool aider` |
+| **Windsurf** | `./scripts/install.sh --tool windsurf` |
+| **OpenClaw** | `./scripts/install.sh --tool openclaw` |
+| **Qwen Code** | `./scripts/install.sh --tool qwen` |
+| **Kimi Code** | `./scripts/install.sh --tool kimi` |
 
-<br/>
-
----
-
-## Why this matters
-
-Every founder-led creator business eventually hits the same wall: the founder IS every department.
-
-The closer leaves at month 8 and the pipeline collapses. The VA copies last quarter's launch and the offer falls flat. The VSL is the only one that books calls because the founder is the only one who can write it — so the calendar bottlenecks on a single human.
-
-Encoding changes the shape of the week. Your judgement — pricing logic, qualification instincts, voice, quality standards, the patterns you carry in your head — gets written into agents that run each department on your behalf. The founder stays. The judgement scales. The business compounds.
-
-Every cycle, each department gets sharper. The gap between your firm and every competitor operating off memory widens.
-
-This is one template in the library. More shipping, vertical by vertical. Every outcome claim we publish traces to a real deployment with a real operator. Thesis, method, and source go public on ideas. Receipts wait their turn.
-
-<br/>
-
----
-
-## Roadmap
-
-- ✅ 41 agents · 7 departments · 36 skills shipped
-- ✅ 99 framework docs · 18 operator playbooks · 11 vertical packs
-- ✅ 170+ swipe-file specimens · 20 output templates · 11 legal templates
-- ✅ Eleven runtime integrations: Claude Code · Copilot · Gemini · Cursor · Aider · Windsurf · OpenClaw · Qwen · Kimi · OpenCode · Antigravity
-- ✅ Trigger manifest: cron · webhook · event
-- ✅ Receipt trail across every skill
-- ⚪ Voice-drift detection across long-form copy
-- ⚪ Multi-operator org configurations
-- ⚪ Per-skill benchmarks library
-- ⚪ Workspace versioning · diff · rollback tooling
-- ⚪ Vertical packs: B2B SaaS · agency-services · info-product · e-com
-- ⚪ Heuresis Cloud — managed hosting for the workspace
-
-<br/>
-
----
-
-## Repository layout
-
-| Folder | What it is |
-|---|---|
-| [`.claude/commands/`](.claude/commands/) | Claude Code slash-command shims — one `.md` per skill, wires `/skill-name` to its runtime |
-| [`.github/`](.github/) | GitHub-native config: issue templates, PR template, contribution guide |
-| [`agents/`](agents/) | 41 agent role definitions — CEO, 7 department heads, 33 specialists |
-| [`docs/`](docs/) | User documentation: quickstart, architecture, FAQ, glossary, file tree, skill authoring guide |
-| [`prompts/`](prompts/) | Domain-indexed prompt library: research, sales, content, email, ads, analytics, voice |
-| [`reference/`](reference/) | Methodology library: frameworks, operator playbooks, swipe files, templates, vertical playbooks, legal templates |
-| [`skills/`](skills/) | 36 skill packages — each with `SKILL.md`, variants, examples, evidence, runtime adapters |
-| [`spec/`](spec/) | Workspace specifications: banned vocabulary, context thresholds, runtime contracts |
-| [`workflows/`](workflows/) | Operational workflows: client onboarding, division pipelines, automations, handoffs, ops cadences |
+Full details per tool: **[integrations/README.md](integrations/README.md)**.
 
 <br/>
 
@@ -374,8 +217,6 @@ This is one template in the library. More shipping, vertical by vertical. Every 
 
 ## License
 
-**Heuresis Source License 1.0** — see [LICENSE](LICENSE).
-
-Solo developers, passion projects, testing, learning: free. Company use, client deployments, or anything sold: email [Syed@heuresis.ai](mailto:Syed@heuresis.ai) first. Marketing it is welcome — link this repository; it is the sole distribution point. No copies, no rebrands, no resale. Violations get DMCA takedowns and platform copyright complaints.
+**Heuresis Source License 1.0** — see [LICENSE](LICENSE). Free for solo developers, learning, and testing. Company use, client work, or anything resold: email [Syed@heuresis.ai](mailto:Syed@heuresis.ai) first.
 
 Built by [Syed Hussain](https://heuresis.ai) at [Heuresis](https://heuresis.ai).
